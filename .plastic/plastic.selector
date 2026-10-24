@@ -1,0 +1,4 @@
+repository "Kopdes Simulator/Kopdes Simulator@1375805874158@cloud"
+  path "/"
+    br "/main"
+    co "/main"
